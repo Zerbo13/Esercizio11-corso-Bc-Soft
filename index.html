@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Esercizio 11</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>ESERCIZIO SU POSITION, DISPLAY, FLOAT, VISIBILITY E Z-INDEX</h1>
+      <p>Questo header è sticky</p>
+    </header>
+
+    <main class="wrap">
+      <section class="card">
+        <h2>Position</h2>
+        <div class="box position-static">Static</div>
+        <div class="position-relative">
+          <div class="box">Relative</div>
+        </div>
+        <div class="position-absolute">
+          <div class="box">Absolute</div>
+        </div>
+        <div class="box position-fixed">Fixed</div>
+      </section>
+
+      <section class="card">
+        <h2>Display, float, visibility, z-index</h2>
+        <div class="box display-block">Block</div>
+        <span class="display-inline">Inline</span>
+        <span class="display-inline-block">Inline-block</span>
+
+        <div class="display-flex">
+          <div class="mini">Flex 1</div>
+          <div class="mini">Flex 2</div>
+        </div>
+
+        <div class="display-grid">
+          <div class="mini">Grid 1</div>
+          <div class="mini">Grid 2</div>
+        </div>
+
+        <div class="box display-none">None</div>
+
+        <div class="display-table">
+          <div class="row">
+            <div class="cell">A</div>
+            <div class="cell">B</div>
+          </div>
+        </div>
+
+        <div class="box visibility-visible">Visible</div>
+        <div class="box visibility-hidden">Hidden</div>
+
+        <div class="float-clear">
+          <img src="https://picsum.photos/80/60" alt="Immagine" />
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+        </div>
+
+        <div class="z-index">
+          <div class="z one">1</div>
+          <div class="z two">2</div>
+          <div class="z three">3</div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>

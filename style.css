@@ -1,0 +1,174 @@
+:root {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0 20px 40px;
+  background: #f5f7ff;
+  color: #222;
+}
+
+.wrap {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background-color: #1d4ed8;
+  color: white;
+  text-align: center;
+  padding: 16px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background-color: white;
+  padding: 16px;
+  margin-bottom: 16px;
+  border: 2px solid #333;
+  border-radius: 8px;
+}
+
+.box,
+.mini {
+  border: 2px solid #2563eb;
+  background-color: #dbeafe;
+  padding: 8px;
+  border-radius: 6px;
+  margin: 8px 0;
+}
+
+.position-static {
+  position: static;
+}
+
+.position-relative {
+  position: relative;
+  height: 70px;
+}
+
+.position-absolute {
+  position: relative;
+  height: 80px;
+}
+
+.position-absolute .box {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+}
+
+.position-fixed {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  background-color: #ef4444;
+  color: white;
+  border: none;
+}
+
+.display-block {
+  display: block;
+}
+
+.display-inline {
+  display: inline;
+  margin-right: 10px;
+}
+
+.display-inline-block {
+  display: inline-block;
+}
+
+.display-flex {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.display-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin: 10px 0;
+}
+
+.display-none {
+  display: none;
+}
+
+.display-table {
+  display: table;
+  width: 100%;
+  border-collapse: collapse;
+  margin: 10px 0;
+}
+
+.row {
+  display: table-row;
+}
+
+.cell {
+  display: table-cell;
+  border: 1px solid #999;
+  padding: 8px;
+}
+
+.visibility-hidden {
+  visibility: hidden;
+}
+
+.float-clear img {
+  float: left;
+  margin-right: 10px;
+}
+
+.float-clear p {
+  clear: both;
+  padding-top: 8px;
+}
+
+.z-index {
+  position: relative;
+  height: 90px;
+  margin-top: 10px;
+}
+
+.z {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+.one {
+  left: 0;
+  top: 0;
+  z-index: 1;
+  background: #2563eb;
+}
+
+.two {
+  left: 28px;
+  top: 18px;
+  z-index: 3;
+  background: #dc2626;
+}
+
+.three {
+  left: 58px;
+  top: 10px;
+  z-index: 2;
+  background: #16a34a;
+}
